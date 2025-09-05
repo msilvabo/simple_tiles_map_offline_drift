@@ -1,0 +1,29 @@
+Set-Content -Path .\.pubignore -Value @'
+# Archivos que NO deben publicarse en pub.dev
+/.dart_tool/
+/.idea/
+/.vscode/
+/.git/
+/.github/
+/.gitignore
+/.metadata
+/.pubignore
+/example/
+/capturas/
+/test/
+/android/
+/ios/
+/web/
+/windows/
+/linux/
+/macos/
+/build/
+/pubspec.lock
+.DS_Store
+Thumbs.db
+
+# Archivos específicos problemáticos
+lib/batabase/
+lib/models/
+example/main.dart
+'@
